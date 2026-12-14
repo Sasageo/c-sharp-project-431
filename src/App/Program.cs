@@ -1,1 +1,30 @@
-﻿Console.WriteLine("Welcome to the Brain Games!");
+﻿while (true)
+{
+    Console.WriteLine("Please enter the game number and press Enter.");
+    Console.WriteLine("1 - Greet");
+    Console.WriteLine("2 - Even");
+    Console.WriteLine("3 - Calculator");
+    Console.WriteLine("0 - Exit");
+
+    Console.Write("Your choice: ");
+    string? choice = Console.ReadLine();
+    int gameNumber = int.Parse(choice);
+    switch (gameNumber)
+    {
+        case 1:
+            Cli.Greet();
+            break;
+        case 2:
+            Games.GameEven();
+            break;
+        case 3:
+            Games.GameCalc();
+            break;
+        case 0:
+            Console.WriteLine("Exiting the game. Goodbye!");
+            return;
+        default:
+            Console.WriteLine("Invalid choice. Please try again.");
+            break;
+    }
+}

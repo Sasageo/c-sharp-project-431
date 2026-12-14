@@ -6,6 +6,14 @@
 
 Учебный проект Хекслета: https://ru.hexlet.io/programs/c-sharp
 
+## Игра Even
+
+Запуск и победа:
+![alt text](image.png)
+
+Проигрыш: 
+
+![alt text](image-1.png)
 
 ## Стек
 
