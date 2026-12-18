@@ -75,6 +75,39 @@ public static class Games
 
     public static void GameGCD()
     {
-        
+        string userName = Cli.Greet();
+        Random rand = new Random();
+        Console.WriteLine("Find the greatest common divisor of given numbers.");
+
+        for(int i = 0; i < 3; i++)
+        {       
+            int num1 = rand.Next(0, 101);
+            int num2 = rand.Next(0, 101);
+            string question = num1 + " " + num2;
+
+            while(num2 != 0)
+            {
+                int temp = num2;
+                num2 = num1%num2;
+                num1 = temp;
+            }
+
+            int answer = num1;
+
+            bool QA = Engine.GameCheck(
+                answer.ToString(),
+                question,
+                userName
+            );
+
+            if (!QA)
+            {
+                break;
+            }
+            else if (i == 2)
+            {
+                Console.WriteLine($"Congratulations, {userName}!");
+            }
+        }
     }
 }

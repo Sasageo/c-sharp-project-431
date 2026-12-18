@@ -24,6 +24,14 @@
 Проигрыш: 
 ![alt text](image-3.png)
 
+## Игра GCD
+
+Запуск и победа: 
+![alt text](image-4.png)
+
+Проигрыш:
+![alt text](image-5.png)
+
 ## Стек
 
 - Csharp
