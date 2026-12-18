@@ -1,4 +1,4 @@
-﻿string userName = Cli.Greet();
+﻿//string userName = Cli.Greet();
 while (true)
 {
     Console.WriteLine("Please enter the game number and press Enter.");
@@ -22,22 +22,22 @@ while (true)
     switch (gameNumber)
     {
         case 1:
-            userName = Cli.Greet();
+            Cli.Greet();
             break;
         case 2:
-            Games.GameEven(userName);
+            Games.GameEven();
             break;
         case 3:
-            Games.GameCalc(userName);
+            Games.GameCalc();
             break;
         case 4:
-            Games.GameGCD(userName);
+            Games.GameGCD();
             break;
         case 5:
-            Games.GameProgression(userName);
+            Games.GameProgression();
             break;
         case 6:
-            Games.GamePrime(userName);
+            Games.GamePrime();
             break;
         case 0:
             Console.WriteLine("Exiting the game. Goodbye!");
