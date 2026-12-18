@@ -1,8 +1,7 @@
 public static class Games
 {
-    public static void GameEven()
+    public static void GameEven(string userName)
     {
-        string userName = Cli.Greet();
 
         Console.WriteLine("Answer 'yes' if the number is even, otherwise answer 'no'.");
 
@@ -24,9 +23,8 @@ public static class Games
         }
     }
 
-    public static void GameCalc()
+    public static void GameCalc(string userName)
     {
-        string userName = Cli.Greet();
         string operators = "+-*";
         Random randomOperator = new Random();
         Random randomNumber = new Random();
@@ -72,9 +70,8 @@ public static class Games
         }
     }
 
-    public static void GameGCD()
+    public static void GameGCD(string userName)
     {
-        string userName = Cli.Greet();
         Random rand = new Random();
         Console.WriteLine("Find the greatest common divisor of given numbers.");
 
@@ -106,9 +103,8 @@ public static class Games
         }
     }
 
-    public static void GameProgression()
+    public static void GameProgression(string userName)
     {
-        string userName = Cli.Greet();
         Random rand = new Random();
         Console.WriteLine("What number is missing in the progression?");
 
@@ -163,9 +159,8 @@ public static class Games
         return arr;
     }
 
-    public static void GamePrime()
+    public static void GamePrime(string userName)
     {
-        string userName = Cli.Greet();
         Random rand = new Random();
         Console.WriteLine("Answer 'yes' if given number is prime. Otherwise answer 'no'.");
 

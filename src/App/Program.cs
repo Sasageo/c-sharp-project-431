@@ -1,4 +1,4 @@
-﻿Cli.Greet();
+﻿string userName = Cli.Greet();
 while (true)
 {
     Console.WriteLine("Please enter the game number and press Enter.");
@@ -12,26 +12,32 @@ while (true)
 
     Console.Write("Your choice: ");
     string? choice = Console.ReadLine();
-    int gameNumber = int.Parse(choice);
+
+    if (!int.TryParse(choice, out int gameNumber))
+    {
+        Console.WriteLine("Invalid choice. Please try again.");
+        continue;
+    }
+
     switch (gameNumber)
     {
         case 1:
-            Cli.Greet();
+            userName = Cli.Greet();
             break;
         case 2:
-            Games.GameEven();
+            Games.GameEven(userName);
             break;
         case 3:
-            Games.GameCalc();
+            Games.GameCalc(userName);
             break;
         case 4:
-            Games.GameGCD();
+            Games.GameGCD(userName);
             break;
         case 5:
-            Games.GameProgression();
+            Games.GameProgression(userName);
             break;
         case 6:
-            Games.GamePrime();
+            Games.GamePrime(userName);
             break;
         case 0:
             Console.WriteLine("Exiting the game. Goodbye!");
