@@ -25,6 +25,7 @@ public static class Games
     }
 
     public static void GameCalc()
+
     {
         string userName = Cli.Greet();
         string operators = "+-*";
@@ -70,5 +71,10 @@ public static class Games
                 Console.WriteLine($"Congratulations, {userName}!");
             }
         }
+    }
+
+    public static void GameGCD()
+    {
+        
     }
 }

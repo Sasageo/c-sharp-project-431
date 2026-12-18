@@ -4,7 +4,7 @@ public static class Engine
     {
         Console.WriteLine($"Question: {question}");
 
-        Console.WriteLine("Your answer: ");
+        Console.Write("Your answer: ");
 
         string userAnswer = Console.ReadLine();
 

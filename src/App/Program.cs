@@ -6,6 +6,7 @@ while (true)
     Console.WriteLine("1 - Greet");
     Console.WriteLine("2 - Even");
     Console.WriteLine("3 - Calculator");
+    Console.WriteLine("4 - GCD");
     Console.WriteLine("0 - Exit");
 
     Console.Write("Your choice: ");
@@ -21,6 +22,9 @@ while (true)
             break;
         case 3:
             Games.GameCalc();
+            break;
+        case 4:
+            Games.GameGCD();
             break;
         case 0:
             Console.WriteLine("Exiting the game. Goodbye!");
