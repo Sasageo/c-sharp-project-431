@@ -15,6 +15,15 @@
 
 ![alt text](image-1.png)
 
+
+## Игра Calculator
+
+Запуск и победа: 
+![alt text](image-2.png)
+
+Проигрыш: 
+![alt text](image-3.png)
+
 ## Стек
 
 - Csharp
