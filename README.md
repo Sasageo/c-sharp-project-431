@@ -32,6 +32,14 @@
 Проигрыш:
 ![alt text](image-5.png)
 
+## Игра Progression
+
+Запуск и победа: 
+![alt text](image-7.png)
+
+Проигрыш:
+![alt text](image-6.png)
+
 ## Стек
 
 - Csharp

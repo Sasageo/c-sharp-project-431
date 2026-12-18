@@ -110,4 +110,66 @@ public static class Games
             }
         }
     }
+
+    public static void GameProgression()
+    {
+        string userName = Cli.Greet();
+        Random rand = new Random();
+        Console.WriteLine("What number is missing in the progression?");
+
+        for(int i = 0; i < 3; i++)
+        {
+            int[] arr = ProgressionGenerate(rand.Next(5, 11));
+            int empty = rand.Next(1, arr.Length-1);
+            int answer = arr[empty];
+            string question = "";
+
+            for(int j = 0; j < arr.Length; j++)
+            {
+                if(j != arr.Length - 1 && j != empty)
+                {
+                    question += arr[j] + ", ";
+                }
+                else if(j == empty)
+                {
+                    question += "..." + ", ";
+                }
+                else
+                {
+                    question += arr[j];
+                }
+            }
+
+            bool QA = Engine.GameCheck(
+                answer.ToString(),
+                question,
+                userName
+            );
+
+            if (!QA)
+            {
+                break;
+            }
+            else if (i == 2)
+            {
+                Console.WriteLine($"Congratulations, {userName}!");
+            }
+        }
+    }
+
+    public static int[] ProgressionGenerate(int length)
+    {
+        Random rand = new Random();
+        int[] arr = new int[length];
+        arr[0] = rand.Next(1, 5);
+        int step = rand.Next(2, 6);
+
+
+        for(int i = 1; i < length; i++)
+        {
+            arr[i] = arr[0] + i * step;
+        }
+
+        return arr;
+    }
 }
