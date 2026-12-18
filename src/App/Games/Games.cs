@@ -123,11 +123,11 @@ public static class Games
             {
                 if (j != arr.Length - 1 && j != empty)
                 {
-                    question += arr[j] + ", ";
+                    question += arr[j] + " ";
                 }
                 else if (j == empty)
                 {
-                    question += "..." + ", ";
+                    question += ".." + " ";
                 }
                 else
                 {
