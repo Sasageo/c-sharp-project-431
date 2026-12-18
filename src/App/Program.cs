@@ -8,6 +8,7 @@ while (true)
     Console.WriteLine("3 - Calculator");
     Console.WriteLine("4 - GCD");
     Console.WriteLine("5 - Progression");
+    Console.WriteLine("6 - Prime");
     Console.WriteLine("0 - Exit");
 
     Console.Write("Your choice: ");
@@ -29,6 +30,9 @@ while (true)
             break;
         case 5:
             Games.GameProgression();
+            break;
+        case 6:
+            Games.GamePrime();
             break;
         case 0:
             Console.WriteLine("Exiting the game. Goodbye!");

@@ -172,4 +172,52 @@ public static class Games
 
         return arr;
     }
+
+    public static void GamePrime()
+    {
+        string userName = Cli.Greet();
+        Random rand = new Random();
+        Console.WriteLine("Answer 'yes' if given number is prime. Otherwise answer 'no'.");
+
+        for(int i = 0; i < 3; i++)
+        {
+            int n = rand.Next(0, 101);
+            
+            string answer = "";
+
+            if (IsPrime(n)) answer = "yes";
+            else answer = "no";
+
+            bool QA = Engine.GameCheck(
+                answer.ToString(),
+                n.ToString(),
+                userName
+            );
+
+            if (!QA)
+            {
+                break;
+            }
+            else if (i == 2)
+            {
+                Console.WriteLine($"Congratulations, {userName}!");
+            }
+        }
+    }
+
+    public static bool IsPrime(int n)
+    {
+        if(n < 2) return false;
+        if(n == 2) return true;
+        if(n % 2 == 0) return false;
+
+        for (int i = 3; i <= Math.Sqrt(n); i++)
+        {
+            if (n % i == 0)
+                return false;
+        }
+
+        return true;
+    }
+
 }

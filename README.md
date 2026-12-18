@@ -40,6 +40,13 @@
 Проигрыш:
 ![alt text](image-6.png)
 
+## Игра Prime
+
+Запуск и победа: 
+![alt text](image-9.png)
+
+Проигрыш:
+![alt text](image-8.png)
 ## Стек
 
 - Csharp
