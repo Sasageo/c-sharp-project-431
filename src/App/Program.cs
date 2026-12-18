@@ -1,6 +1,6 @@
 ﻿//string userName = Cli.Greet();
-while (true)
-{
+//while (true)
+//{
     Console.WriteLine("Please enter the game number and press Enter.");
     Console.WriteLine("1 - Greet");
     Console.WriteLine("2 - Even");
@@ -16,7 +16,7 @@ while (true)
     if (!int.TryParse(choice, out int gameNumber))
     {
         Console.WriteLine("Invalid choice. Please try again.");
-        continue;
+        return;
     }
 
     switch (gameNumber)
@@ -46,4 +46,4 @@ while (true)
             Console.WriteLine("Invalid choice. Please try again.");
             break;
     }
-}
+//}
