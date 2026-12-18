@@ -25,7 +25,6 @@ public static class Games
     }
 
     public static void GameCalc()
-
     {
         string userName = Cli.Greet();
         string operators = "+-*";
@@ -79,26 +78,22 @@ public static class Games
         Random rand = new Random();
         Console.WriteLine("Find the greatest common divisor of given numbers.");
 
-        for(int i = 0; i < 3; i++)
-        {       
+        for (int i = 0; i < 3; i++)
+        {
             int num1 = rand.Next(0, 101);
             int num2 = rand.Next(0, 101);
             string question = num1 + " " + num2;
 
-            while(num2 != 0)
+            while (num2 != 0)
             {
                 int temp = num2;
-                num2 = num1%num2;
+                num2 = num1 % num2;
                 num1 = temp;
             }
 
             int answer = num1;
 
-            bool QA = Engine.GameCheck(
-                answer.ToString(),
-                question,
-                userName
-            );
+            bool QA = Engine.GameCheck(answer.ToString(), question, userName);
 
             if (!QA)
             {
@@ -117,20 +112,20 @@ public static class Games
         Random rand = new Random();
         Console.WriteLine("What number is missing in the progression?");
 
-        for(int i = 0; i < 3; i++)
+        for (int i = 0; i < 3; i++)
         {
             int[] arr = ProgressionGenerate(rand.Next(5, 11));
-            int empty = rand.Next(1, arr.Length-1);
+            int empty = rand.Next(1, arr.Length - 1);
             int answer = arr[empty];
             string question = "";
 
-            for(int j = 0; j < arr.Length; j++)
+            for (int j = 0; j < arr.Length; j++)
             {
-                if(j != arr.Length - 1 && j != empty)
+                if (j != arr.Length - 1 && j != empty)
                 {
                     question += arr[j] + ", ";
                 }
-                else if(j == empty)
+                else if (j == empty)
                 {
                     question += "..." + ", ";
                 }
@@ -140,11 +135,7 @@ public static class Games
                 }
             }
 
-            bool QA = Engine.GameCheck(
-                answer.ToString(),
-                question,
-                userName
-            );
+            bool QA = Engine.GameCheck(answer.ToString(), question, userName);
 
             if (!QA)
             {
@@ -164,8 +155,7 @@ public static class Games
         arr[0] = rand.Next(1, 5);
         int step = rand.Next(2, 6);
 
-
-        for(int i = 1; i < length; i++)
+        for (int i = 1; i < length; i++)
         {
             arr[i] = arr[0] + i * step;
         }
@@ -179,20 +169,18 @@ public static class Games
         Random rand = new Random();
         Console.WriteLine("Answer 'yes' if given number is prime. Otherwise answer 'no'.");
 
-        for(int i = 0; i < 3; i++)
+        for (int i = 0; i < 3; i++)
         {
             int n = rand.Next(0, 101);
-            
+
             string answer = "";
 
-            if (IsPrime(n)) answer = "yes";
-            else answer = "no";
+            if (IsPrime(n))
+                answer = "yes";
+            else
+                answer = "no";
 
-            bool QA = Engine.GameCheck(
-                answer.ToString(),
-                n.ToString(),
-                userName
-            );
+            bool QA = Engine.GameCheck(answer.ToString(), n.ToString(), userName);
 
             if (!QA)
             {
@@ -207,9 +195,12 @@ public static class Games
 
     public static bool IsPrime(int n)
     {
-        if(n < 2) return false;
-        if(n == 2) return true;
-        if(n % 2 == 0) return false;
+        if (n < 2)
+            return false;
+        if (n == 2)
+            return true;
+        if (n % 2 == 0)
+            return false;
 
         for (int i = 3; i <= Math.Sqrt(n); i++)
         {
@@ -219,5 +210,4 @@ public static class Games
 
         return true;
     }
-
 }

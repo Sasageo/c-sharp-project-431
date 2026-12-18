@@ -1,5 +1,4 @@
-﻿
-Cli.Greet();
+﻿Cli.Greet();
 while (true)
 {
     Console.WriteLine("Please enter the game number and press Enter.");
